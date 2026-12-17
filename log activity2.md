@@ -6,7 +6,7 @@ Log activity
 |----|------|---------|-------------------------------------------------|----------------------------------|----------------------------------------------------| 
 | 1  |13/12 |Khadijah |Create and share Google Doc                      |Google Doc                        |Google Doc created                                  |
 | 2  |14/12 |Khadijah |Create cover page                                |Google Doc                        |Cover page created                                  |
-| 3  |15/12 |         |                                                 |                                  |                                                    |
+| 3  |15/12 |Adriana  | Write about what project management is          |ORTECH Slide presentation         |                                                    |
 | 4  |15/12 |         |                                                 |                                  |                                                    |
 | 5  |15/12 |         |                                                 |                                  |                                                    |
 | 6  |15/12 |         |                                                 |                                  |                                                    |
