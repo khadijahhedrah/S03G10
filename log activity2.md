@@ -12,7 +12,7 @@ Log activity
 | 6  |15/12 |         |                                                 |                                  |                                                    |
 | 7  |15/12 |Khadijah |Write steps to handle a Data Engineering project |ORTECH Slide                      |Complete steps to handle a Data Engineering project |
 | 8  |1712  |Khadijah |Write reflection base on the industry talk       |Google Doc                        |Complete individual reflection                      |
-| 9  |17/12 |         |                                                 |                                  |                                                    |
+| 9  |17/12 |Khadijah |Create a file for the log activity               |GitHub                            |Log activity2.md created                            |
 | 10 |17/12 |         |                                                 |                                  |                                                    |
 | 11 |17/12 |         |                                                 |                                  |                                                    |
 | 12 |17/12 |         |                                                 |                                  |                                                    |
