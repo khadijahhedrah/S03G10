@@ -8,7 +8,7 @@ Log activity
 | 2  |14/12 |Khadijah |Create cover page                                |Google Doc                        |Cover page created                                  |
 | 3  |15/12 |Adriana  |Write about what project management is           |ORTECH Slide presentation         |Complete the definition of project management with explaination                                                   |
 | 4  |15/12 |Adriana  |Write reflection based  the industry talk        |Google Docs                       |Complete individual reflection                                                    |
-| 5  |15/12 |Adriana  |Add page numbers on every page of the report     |Google Docs                       |Page numbers were added                                                    |
+| 5  |15/12 |Adriana  |Add page numbers and format the text to be justified|Google Docs                       |Page numbers were added and justified text alignment was applied                                                    |
 | 6  |15/12 |         |                                                 |                                  |                                                    |
 | 7  |15/12 |Khadijah |Write steps to handle a Data Engineering project |ORTECH Slide                      |Complete steps to handle a Data Engineering project |
 | 8  |1712  |Khadijah |Write reflection base on the industry talk       |Google Doc                        |Complete individual reflection                      |
