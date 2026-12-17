@@ -9,7 +9,7 @@ Log activity
 | 3  |15/12 |Adriana  |Write about what project management is           |ORTECH Slide presentation         |Complete the definition of project management with explaination                                                   |
 | 4  |15/12 |Adriana  |Write reflection based  the industry talk        |Google Docs                       |Complete individual reflection                                                    |
 | 5  |15/12 |Adriana  |Add page numbers and format the text to be justified|Google Docs                       |Page numbers were added and justified text alignment was applied                                                    |
-| 6  |15/12 |         |                                                 |                                  |                                                    |
+| 6  |15/12 |Adriana  |Add reference to the report                      |ORTECH Slide  Presentation        |Reference was added and formatted                                                    |
 | 7  |15/12 |Khadijah |Write steps to handle a Data Engineering project |ORTECH Slide                      |Complete steps to handle a Data Engineering project |
 | 8  |1712  |Khadijah |Write reflection base on the industry talk       |Google Doc                        |Complete individual reflection                      |
 | 9  |17/12 |Khadijah |Create a file for the log activity               |GitHub                            |Log activity2.md created                            |
