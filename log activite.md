@@ -24,3 +24,4 @@ Log activity
 | 18 |18/11 |    1   |Add references                                            |Microsoft Word                                                        |Add reference following the format given                |
 | 19 |18/11 |    1   |Create a GitHub respository for group member              |GitHub                                                                |Respositories S03G10                                    |
 | 20 |18/11 |    1   |Added group members as repository collaborator            |Searcing Google on how to add collaborator in GitHub                  |Member can edit respository                             |
+| 21 |26/11 |  1,2,3 |Create a post in LinkedIn                                 |LinkedIn                                                              |Post created                                            |
