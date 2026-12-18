@@ -13,7 +13,7 @@ Log activity
 | 7  |15/12 |Khadijah |Write steps to handle a Data Engineering project |ORTECH Slide                      |Complete steps to handle a Data Engineering project |
 | 8  |1712  |Khadijah |Write reflection base on the industry talk       |Google Doc                        |Complete individual reflection                      |
 | 9  |17/12 |Khadijah |Create a file for the log activity               |GitHub                            |Log activity2.md created                            |
-| 10 |17/12 |         |                                                 |                                  |                                                    |
-| 11 |17/12 |         |                                                 |                                  |                                                    |
-| 12 |17/12 |         |                                                 |                                  |                                                    |
-| 13 |17/12 |         |                                                 |                                  |                                                    |
+| 10 |15/12 |Muzakkir |write the description of the speaker experience  |Muhammad Haziq (speaker) linkedin |description of the speaker experience               |
+| 11 |15/12 |Muzakkir |write the definition of what or tech is          |https://www.slideshare.net/ortech/corporate-overview-or-technologies-sdn-bhd-malaysia|definition of what or tech is                       |
+| 12 |15/12 |Muzakkir |write reflection based on industry talk          |Google doc                        |complete individual reflection                      |
+| 13 |15/12 |Muzakkir |add references                                   |https://www.slideshare.net/ortech/corporate-overview-or-technologies-sdn-bhd-malaysia & Muhammad Haziq (speaker) linkedin                                  |add reference follow the format given               |
